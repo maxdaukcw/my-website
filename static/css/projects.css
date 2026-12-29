@@ -1,0 +1,30 @@
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax(260px, 1fr) );
+    gap: 24px;
+}
+
+.project-card {
+    display: block;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s ease;
+}
+
+    .project-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .project-card img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .project-card h2 {
+        margin-top: 12px;
+    }

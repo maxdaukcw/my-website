@@ -1,4 +1,61 @@
 baseURL = 'http://localhost:1313/'
-languageCode = 'en-us'
-title = 'My Website'
-theme = 'ananke'
+locale = 'en-us'
+title = 'Maximilian Dauber'
+theme = 'gokarna'
+
+[[menu.main]]
+name = 'Home'
+pageRef = '/'
+weight = 1
+
+[[menu.main]]
+name = 'Projects'
+pageRef = '/projects'
+weight = 2
+
+[[menu.main]]
+name = "Tags"
+url = "/tags/"
+weight = 3
+
+[[menu.main]]
+name = 'About'
+pageRef = '/about'
+weight = 4
+
+[[menu.main]]
+    # Unique identifiers are required for menu entries without a name property,
+    # or for menu entries which re-use a name
+    identifier = "email"
+
+    # Absolute URL to external resource
+    url = "mailto:maximilian.dauber@stud.tu-darmstadt.de"
+    weight = 5
+    
+    # Surround the menu entry (or name) with HTML content, such as Feather
+    # icons: https://feathericons.com
+    pre = "<span data-feather='mail'></span>"
+    post = ""
+
+[[menu.main]]
+    # Unique identifiers are required for menu entries without a name property,
+    # or for menu entries which re-use a name
+    identifier = "github"
+
+    # Absolute URL to external resource
+    url = "https://github.com/maxdaukcw"
+    weight = 6
+    
+    # Surround the menu entry (or name) with HTML content, such as Feather
+    # icons: https://feathericons.com
+    pre = "<span data-feather='github'></span>"
+    post = ""
+
+[params]
+    socialIcons = [
+      {name = "email", url = "mailto:maximilian.dauber@stud.tu-darmstadt.de"},
+      {name = "email", url = "mailto:maxdau@t-online.de"},
+      {name = "github", url = "https://github.com/maxdaukcw"},
+      {name = "instagram", url = "https://www.instagram.com/maxdaukcw"},
+      #{name = "discord", url = "https://example.com"},
+    ]

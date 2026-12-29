@@ -1,0 +1,40 @@
++++
+title = "VRChairRacer"
+date = 2026-11-28
+draft = false
+
+description = "A VR racing game controlled using an office chair."
+
+weight = 1
+
+image = "thumbnail.jpg"
+
+tags = ["Unity", "VR", "C#", "Research"]
++++
+
+## Overview
+
+VRChairRacer is a virtual reality racing game
+that uses the tilting motion of an office chair
+as a locomotion technique.
+
+## Motivation
+
+The project explores alternative locomotion
+techniques for virtual reality.
+
+## Implementation
+
+The application was developed using Unity
+and C# for the Meta Quest platform.
+
+## Features
+
+- Chair-based locomotion
+- VR racing gameplay
+- Multiplayer support
+- Custom 3D models
+
+## Media
+
+![Gameplay screenshot](gameplay.jpg)

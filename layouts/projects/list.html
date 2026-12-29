@@ -1,0 +1,29 @@
+{{ define "main" }}
+
+<h1>{{ .Title }}</h1>
+
+<p>{{ .Description }}</p>
+
+<div class="project-grid">
+
+    {{ range .Pages.ByWeight }}
+
+    <a class="project-card"
+       href="{{ .RelPermalink }}">
+
+        {{ with .Resources.Get .Params.image }}
+        <img src="{{ .RelPermalink }}"
+             alt="{{ $.Title }}">
+        {{ end }}
+
+        <h2>{{ .Title }}</h2>
+
+        <p>{{ .Description }}</p>
+
+    </a>
+
+    {{ end }}
+
+</div>
+
+{{ end }}

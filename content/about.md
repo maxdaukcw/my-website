@@ -3,7 +3,6 @@ title = 'About Me'
 draft = false
 +++
 
-# About Me
-Hello! Welcome to my website.
-I study computer science at the Technical University of Darmstadt.
-[GitHub]( You can find my projects on [ https://github.com/maxdaukcw).
+Hello! Welcome to my website.\
+I am a Master's student studying Computer Science at the Technical University of Darmstadt in Germany.
+This website provides an overview of the projects I have worked on.

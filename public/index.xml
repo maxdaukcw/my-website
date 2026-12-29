@@ -1,22 +1,87 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>My Website</title>
+		<title>Projects on Maximilian Dauber</title>
 		<link>http://localhost:1313/</link>
-		<description>Recent content on My Website</description>
+		<description>Recent content in Projects on Maximilian Dauber</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
 		
 		
 		
+			<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>VRChairRacer</title>
+				<link>http://localhost:1313/projects/thesis/vrchairracer/</link>
+				<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/thesis/vrchairracer/</guid>
+				<description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;VRChairRacer is a virtual reality racing game&#xA;that uses the tilting motion of an office chair&#xA;as a locomotion technique.&lt;/p&gt;&#xA;&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;&#xA;&lt;p&gt;The project explores alternative locomotion&#xA;techniques for virtual reality.&lt;/p&gt;&#xA;&lt;h2 id=&#34;implementation&#34;&gt;Implementation&lt;/h2&gt;&#xA;&lt;p&gt;The application was developed using Unity&#xA;and C# for the Meta Quest platform.&lt;/p&gt;&#xA;&lt;h2 id=&#34;features&#34;&gt;Features&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Chair-based locomotion&lt;/li&gt;&#xA;&lt;li&gt;VR racing gameplay&lt;/li&gt;&#xA;&lt;li&gt;Multiplayer support&lt;/li&gt;&#xA;&lt;li&gt;Custom 3D models&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;media&#34;&gt;Media&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;gameplay.jpg&#34; alt=&#34;Gameplay screenshot&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Untiteled Unreal Project</title>
+				<link>http://localhost:1313/projects/untiteledgroupproject/</link>
+				<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/untiteledgroupproject/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/darmstadt/digitaltwin/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/darmstadt/digitaltwin/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/darmstadt/interactioninarvr/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/darmstadt/interactioninarvr/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/darmstadt/munchausenlocomotion/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/darmstadt/munchausenlocomotion/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/darmstadt/seriousgames/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/darmstadt/seriousgames/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/darmstadt/tri6es/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/darmstadt/tri6es/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/introductiontogamedesign/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/introductiontogamedesign/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/projects/nomuralab/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/nomuralab/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>About Me</title>
 				<link>http://localhost:1313/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/about/</guid>
-				<description>&lt;h1 id=&#34;about-me&#34;&gt;About Me&lt;/h1&gt;&#xA;&lt;p&gt;Hello! Welcome to my website.&#xA;I study computer science at the Technical University of Darmstadt.&#xA;[GitHub]( You can find my projects on [ https://github.com/maxdaukcw).&lt;/p&gt;</description>
+				<description>&lt;p&gt;Hello! Welcome to my website.&lt;br&gt;&#xA;I am a Master&amp;rsquo;s student studying Computer Science at the Technical University of Darmstadt in Germany.&#xA;This website provides an overview of the projects I have worked on.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
