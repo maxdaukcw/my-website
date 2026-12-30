@@ -19,5 +19,5 @@ Gemfile.lock
 
 #custom ignores
 .vs/
-public
+public/
 /public
