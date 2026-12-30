@@ -5,6 +5,7 @@ draft = false
 
 description = "A VR racing game controlled using an office chair."
 
+featured = true
 weight = 1
 
 image = "thumbnail.jpg"

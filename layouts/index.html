@@ -1,0 +1,87 @@
+﻿{{ define "main" }}
+
+<section class="home-about">
+    <div class="avatar">
+        {{ if isset .Site.Params "avatarurl" }}
+        <img class={{ .Site.Params.AvatarSize | default "size-m" }}
+             src='{{ .Scratch.Get "avatarImgSrc" }}'
+             alt="{{ .Site.Params.AvatarAltText | default "avatar" }}">
+        {{ end }}
+    </div>
+
+    <h1>{{ .Site.Title }}</h1>
+
+    {{ if isset .Site.Params "description" }}
+    <h2>{{ .Site.Params.Description }}</h2>
+    {{ end }}
+</section>
+
+<div class="flex-break"></div>
+
+{{ if isset .Site.Params "socialicons" }}
+<div class="gk-social-icons">
+    <ul class="gk-social-icons-list">
+        {{ range .Site.Params.SocialIcons }}
+        <li class="gk-social-icon">
+            <a href="{{ .url }}"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Learn more on {{ .name }}">
+                <img class="svg-inject"
+                     src="{{ relURL "svg/icons/" }}{{ .name | lower }}.svg"
+                     alt="">
+            </a>
+        </li>
+        {{ end }}
+    </ul>
+</div>
+{{ end }}
+
+{{ if .Content }}
+<section class="home-content">
+    {{ .Content }}
+</section>
+{{ end }}
+
+<!-- Featured Projects -->
+{{ $projects := where site.RegularPages "Section" "projects" }}
+{{ $featured := where $projects ".Params.featured" true }}
+{{ $featured = sort $featured "Weight" }}
+
+{{ if $featured }}
+<section class="featured-projects">
+
+    <h2>Featured Projects</h2>
+
+    <div class="project-grid">
+
+        {{ range $featured }}
+
+        <a href="{{ .RelPermalink }}" class="project-card">
+
+            {{ with .Resources.Get .Params.thumbnail }}
+            <img src="{{ .RelPermalink }}"
+                 alt="{{ $.Title }}"
+                 class="project-thumbnail">
+            {{ end }}
+
+            <h3>{{ .Title }}</h3>
+
+            <p>{{ .Description }}</p>
+
+        </a>
+
+        {{ end }}
+
+    </div>
+
+    <p class="all-projects">
+        <a href="{{ "/projects/" | relURL }}">
+            View all projects →
+        </a>
+    </p>
+
+</section>
+{{ end }}
+
+{{ end }}
