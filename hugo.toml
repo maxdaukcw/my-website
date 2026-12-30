@@ -9,19 +9,24 @@ pageRef = '/'
 weight = 1
 
 [[menu.main]]
+name = "Resume"
+pageRef = "/resume"
+weight = 2
+
+[[menu.main]]
 name = 'Projects'
 pageRef = '/projects'
-weight = 2
+weight = 3
 
 [[menu.main]]
 name = "Tags"
 url = "/tags/"
-weight = 3
+weight = 4
 
 [[menu.main]]
 name = 'About'
 pageRef = '/about'
-weight = 4
+weight = 5
 
 [[menu.main]]
     # Unique identifiers are required for menu entries without a name property,
@@ -30,7 +35,7 @@ weight = 4
 
     # Absolute URL to external resource
     url = "mailto:maximilian.dauber@stud.tu-darmstadt.de"
-    weight = 5
+    weight = 6
     
     # Surround the menu entry (or name) with HTML content, such as Feather
     # icons: https://feathericons.com
@@ -44,7 +49,7 @@ weight = 4
 
     # Absolute URL to external resource
     url = "https://github.com/maxdaukcw"
-    weight = 6
+    weight = 7
     
     # Surround the menu entry (or name) with HTML content, such as Feather
     # icons: https://feathericons.com

@@ -10,7 +10,7 @@ weight = 1
 
 image = "thumbnail.jpg"
 
-tags = ["Unity", "VR", "C#", "Research"]
+tags = ["Unity", "VR", "C#", "Thesis"]
 +++
 
 ## Overview
