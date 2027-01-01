@@ -11,6 +11,7 @@ weight = 1
 image = "thumbnail.jpg"
 
 tags = ["Unity", "VR", "C#", "Thesis"]
+layout = "custom-section"
 +++
 
 ## Overview

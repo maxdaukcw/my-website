@@ -43,12 +43,18 @@
 </section>
 {{ end }}
 
+
 <!-- Featured Projects -->
-{{ $projects := where site.RegularPages "Section" "projects" }}
+{{ $projectsSection := site.GetPage "section" "projects" }}
+
+{{ if $projectsSection }}
+
+{{ $projects := $projectsSection.Sections }}
 {{ $featured := where $projects ".Params.featured" true }}
 {{ $featured = sort $featured "Weight" }}
 
-{{ if $featured }}
+{{ if gt (len $featured) 0 }}
+
 <section class="featured-projects">
 
     <h2>Featured Projects</h2>
@@ -59,7 +65,7 @@
 
         <a href="{{ .RelPermalink }}" class="project-card">
 
-            {{ with .Resources.Get .Params.thumbnail }}
+            {{ with .Resources.GetMatch "thumbnail.*" }}
             <img src="{{ .RelPermalink }}"
                  alt="{{ $.Title }}"
                  class="project-thumbnail">
@@ -76,12 +82,16 @@
     </div>
 
     <p class="all-projects">
-        <a href="{{ "/projects/" | relURL }}">
+        <a href="{{ $projectsSection.RelPermalink }}">
             View all projects →
         </a>
     </p>
 
 </section>
+
 {{ end }}
+
+{{ end }}
+
 
 {{ end }}

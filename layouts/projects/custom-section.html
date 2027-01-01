@@ -1,0 +1,29 @@
+{{ define "main" }}
+
+<article>
+    <h1>{{ .Title }}</h1>
+
+    {{ with .Description }}
+    <p>{{ . }}</p>
+    {{ end }}
+
+    <div class="project-content">
+        {{ .Content }}
+    </div>
+
+    <h2>Project details</h2>
+
+    <ul>
+        {{ range .Pages.ByWeight }}
+        <li>
+            <a href="{{ .RelPermalink }}">
+                {{ .Title }}
+            </a>
+
+            <p>{{ .Description }}</p>
+        </li>
+        {{ end }}
+    </ul>
+</article>
+
+{{ end }}
