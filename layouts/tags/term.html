@@ -1,0 +1,29 @@
+{{ define "main" }}
+
+<h1>Projects tagged with "{{ .Title }}"</h1>
+
+<div class="project-grid">
+
+    {{ $projects := where .Pages "Section" "projects" }}
+    {{ range $projects.ByWeight }}
+
+    <a href="{{ .RelPermalink }}" class="project-card">
+
+        {{ with .Resources.GetMatch "thumbnail.*" }}
+        <img src="{{ .RelPermalink }}"
+             alt="{{ $.Title }}"
+             class="project-thumbnail">
+        {{ end }}
+
+        <h2>{{ .Title }}</h2>
+        <p>{{ .Description }}</p>
+
+    </a>
+
+    {{ else }}
+    <p>No projects found with this tag.</p>
+    {{ end }}
+
+</div>
+
+{{ end }}

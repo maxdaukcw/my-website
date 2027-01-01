@@ -1,12 +1,11 @@
 +++
 title = "VRChairRacer"
-date = 2026-11-28
 draft = false
 
 description = "A VR racing game controlled using an office chair."
 
 featured = true
-weight = 1
+weight = 1 # 0=draft 1=work 10=thesis 20=private/important 30=other
 
 image = "thumbnail.jpg"
 
